@@ -9,7 +9,7 @@ import os
 # ============================================================
 
 OTAZKY = [
-    # --- DEDIČNOSŤ ---
+    # --- DEDIČNOSŤ A PRENOS INFORMÁCIÍ ---
     (
         "Čo presne z biologického hľadiska znamená pojem gén?",
         ["Základná fyziologická jednotka energetického metabolizmu, presný úsek vnútornej mitochondrie", 
@@ -25,25 +25,11 @@ OTAZKY = [
         2
     ),
     (
-        "Akým biologickým procesom sa presne prenáša genetická informácia z rodičov na ich potomkov?",
-        ["Zabezpečuje ho výhradne zložitý systém prenosu mikroskopickými rozmnožovacími pohlavnými bunkami", 
-         "Zabezpečuje ho rýchly vnútorný obeh prostredníctvom prúdenia bohatej a veľmi výživnej krvnej plazmy", 
-         "Zabezpečuje ho priama plynulá respiračná fyziologická výmena obohateného dýchaného vzdušného kyslíka"],
-        0
-    ),
-    (
-        "Ktorými primárnymi javmi a významnými mechanizmami sa vo svojej podstate zaoberá odbor genetika?",
+        "Ktorými primárnymi javmi a mechanizmami sa vo svojej podstate zaoberá odbor genetika?",
         ["Sústreďuje sa na skúmanie princípov určujúcich zložitú dedičnosť a trvalú biologickú premenlivosť", 
          "Sústreďuje sa na pozorovanie postupného historického biologického rastu a vývoja raného embrya", 
          "Sústreďuje sa na podrobnú teoretickú katalogizáciu a triedenie nájdených i žijúcich organizmov"],
         0
-    ),
-    (
-        "Ktorá významná historická postava vedy je oficiálne a dlhodobo považovaná za zakladateľa genetiky?",
-        ["Mimoriadne významný a vo svete uznávaný dôležitý anglický bádateľ a prírodovedec Charles Darwin", 
-         "Významný a vo svete mimoriadne uznávaný rehoľník, biológ a prírodovedec Johann Gregor Mendel", 
-         "Mimoriadne významný a veľmi známy dôležitý prelomový francúzsky dlhoročný chemik Louis Pasteur"],
-        1
     ),
     (
         "Akým bežným charakteristickým tvarom sa obvykle prejavujú mikroskopické vnútorné chromozómy?",
@@ -53,106 +39,180 @@ OTAZKY = [
         1
     ),
     (
-        "Kde presne v anatomickej štruktúre typickej bunky sú dlhodobo a pravidelne umiestnené chromozómy?",
-        ["Sú náhodne rozptýlené vo voľných nepravidelných otvorených štruktúrach v bunkovej tekutej cytoplazme", 
-         "Sú pevne štrukturálne zabudované a nehybne plne zviazané priamo v povrchovej bunkovej membráne", 
-         "Sú konštantne priamo zviazané a mimoriadne bezpečne fyzicky umiestnené v jadre samotnej bunky"],
-        2
-    ),
-    (
-        "Aké konkrétne kľúčové látky a makromolekuly primárne určujú fyziologickú štruktúru u chromozómov?",
-        ["Chromozómy fyziologicky z väčšej časti zvyčajne tvoria veľmi silné rastlinné tuky a zložité cukry", 
-         "Chromozómy fyziologicky preukázateľne tvoria najmä bielkoviny a presné nukleové kyseliny (DNA, RNA)", 
-         "Chromozómy fyziologicky na svoje zloženie rovnako potrebujú zväčša iba lipidy a dostupné vitamíny"],
-        1
-    ),
-    (
-        "Čo presne chemicky definuje všeobecne populárna a celosvetovo vo vede známa a dôležitá skratka DNA?",
+        "Čo presne chemicky definuje všeobecne populárna a celosvetovo vo vede známa skratka DNA?",
         ["Skratka presne definuje zložitú mimoriadne geneticky nosnú dôležitú a významnú deoxyribonukleovú kyselinu", 
          "Skratka odborne popisuje predovšetkým výživnú, i energeticky dôležitú voľnú deoxyglukózovú kyselinu", 
          "Skratka presne nazýva známu a bezfarebnú obyčajnú bežnú a trvalo spomínanú chemickú dihydronukleovú kyselinu"],
         0
     ),
     (
-        "Na aký vizuálny geometrický alebo iný architektonický priestorový útvar sa veľmi podobá štruktúra molekuly DNA?",
-        ["Charakterovo svojim vzhľadom pripomína iba zložito a jednoliaty nepretržitý a priamy rovný nekonečný reťazec", 
-         "Svojím vzhľadom výnimočne nápadne v mikroskope pripomína nádhernú priestorovo špirálovitú spojenú dvojzávitnicu", 
-         "Presným tvarom svojich atómov dokonale vo fyzickom mikroskope pripomína bezchybne rovinný veľmi hladký kruh"],
-        1
-    ),
-
-    # --- PRENOS GENETICKÝCH INFORMÁCIÍ ---
-    (
-        "Z koľkých kompletných párov dôležitých chromozómov presne pozostáva chromozómová výbava zdravého jedinca človeka?",
-        ["Tento mimoriadne dôležitý počet odborne presne zahŕňa výhradne 22 stálych párov (čo fyziologicky udáva 44 chromozómov)", 
-         "Tento mimoriadne charakteristický počet u človeka plne predstavuje presne 23 párov (čo odborne udáva spolu celkovo 46 chromozómov)", 
-         "Tento pre život dôležitý preskúmaný biologický počet veľmi pevne predstavuje limitne 24 párov (čo logicky celkovo udáva 48 chromozómov)"],
+        "Z koľkých kompletných párov dôležitých chromozómov presne pozostáva výbava zdravého človeka?",
+        ["Počet u človeka plne predstavuje presne 22 stálych párov (čo fyziologicky udáva 44 chromozómov)", 
+         "Počet u človeka plne predstavuje presne 23 párov (čo odborne udáva spolu celkovo 46 chromozómov)", 
+         "Počet u človeka plne predstavuje presne 24 párov (čo logicky celkovo udáva 48 chromozómov)"],
         1
     ),
     (
-        "Do akej miery a z akého preukázateľného genetického pôvodného zdroja obvykle pochádzajú chromozómy v každom jednom páre?",
-        ["Pre zaistenie bezchybného materinského prenosu bez ohľadu na pohlavie naisto oba v páre pochádzajú preukázateľne výhradne len od matky", 
-         "Z dôvodu evolučnej rozmanitosti preukázateľne hneď jeden konkrétny chromozóm v danom páre pochádza priamo od otca a druhý zasa vždy od matky", 
-         "S cieľom dominantného prenosu sily a schopností sa geneticky zaistí to, že okamžite preukázateľne obidva v páre pochádzajú výhradne iba od otca"],
-        1
-    ),
-    (
-        "Aký primárny dôležitý vzťah reprezentuje presný pomer i konkrétny konečný celkový počet zastúpených chromozómov pre dcérske i materské bunky?",
-        ["Dcérske bunky majú kvôli intenzívnemu zabezpečeniu počiatočného rýchleho bunkového rastu významne odlišný a vždy jednoznačne niekoľkonásobne vyšší a väčší počet", 
-         "V rámci dokonalého prenosu známych biologických informácií zachovávajú dcérske bunky vo svojom delení preukázateľne konštantný a vždy prísne zhodný rovnaký počet", 
-         "Dcérske bunky majú zámerne kvôli malému vývojovému počiatočnému štádiu prítomne radikálne a preukázateľne vždy iba okrajovo veľmi zmenšený, redukovaný polovičný počet"],
-        1
-    ),
-    (
-        "Aký významný sprievodný dej obvykle vždy pravidelne nastáva priam počiatočne a voľne pri procese a bežnom mikroskopickom prenose genetických dôležitých informácií?",
-        ["S cieľom zachovať úložný jadrový fyziologický voľný priestor novým vyvíjajúcim bunkám zákonite postupne nasleduje celkový rozpad prítomných starších pôvodných vlákien DNA", 
-         "Vzhľadom na priamu dôležitosť pri bezchybnom kopírovaní sady vždy fyziologicky bezpochyby nutne nasleduje dôležité systematické a komplexné identické zdvojenie replikácie DNA", 
-         "Postupným logickým náročným plnohodnotným opotrebovaním vyčerpaného genetického deleného materiálu nevyhnutne nasleduje dlhodobé a i kritické výrazné fyzické zmenšenie jadra"],
-        1
-    ),
-    (
-        "Okrem bežných buniek, akým presným počtom opakovaní redukčných fáz sa delia v človeku priamo zrejúce citlivé funkčné dôležité pohlavné bunky?",
-        ["Pri svojom pomerne priamom rýchlom procese bežnej bunky sa systematicky plynulo jednoducho redukčne a obvykle plnohodnotne fyziologicky procesne takmer výhradne delia presne iba jedenkrát", 
-         "Z dôvodu striktného plnohodnotne požadovaného úbytku genetických zásobných štruktúr pred predpokladaným plánovaným splynutím postupujú nezvyčajné redukčné delenie mimoriadne presne až dvakrát", 
-         "V snahe logického ušetrenia drahocennej mimoriadne vzácnej získanej voľnej vnútornej dôležitej energie prejavujú celkovú potrebu preukázateľného a prísne riadeného štruktúrnej minimalizácie delenia presne trikrát"],
-        1
-    ),
-    (
-        "Aká významná logická kvantitatívna a dôležitá číselná zmena sa vo vzťahu cielene udiava s počtom chromozómov počas presného a delenia živobytotvorných pohlavných buniek?",
-        ["Z mimoriadne biologicky prirodzene i dôležitého udržateľného logického dôvodu dlhodobého zotrvačného biologického zachovania informácie pre trvalú budúcnosť zostáva tento nemenne rovnaký", 
-         "Kvôli fyziologicky prísne plánovanému záverečnému stretnutiu s odlišným kompatibilným vonkajším jedincom, tento počet zotrvačne trvale cielene v procese zmenšuje po dlhšom priamom procese priamo na zdravú polovicu", 
-         "Pre dlhodobo úspešný a spoľahlivý dynamický neprerušený fyzický i veľmi zložitý prenos veľkého zdravého materiálu sa v útrobách preukázateľne z dôvodu zálohy veľmi bezodkladne počet ich génov obratom rýchlo zdvojnásobuje"],
+        "Aký je konečný počet chromozómov v ľudských vyvinutých a zrelých pohlavných bunkách?",
+        ["Vyznačujú sa plnou sadou všetkých chromozómov, čo u človeka predstavuje presne 46 kusov", 
+         "Vyznačujú sa presne polovičnou sadou chromozómov, čo u človeka predstavuje presne 23 kusov", 
+         "Vyznačujú sa redukovanou štvrtinovou sadou chromozómov, čo u človeka predstavuje presne 12 kusov"],
         1
     ),
 
     # --- DEDIČNOSŤ A PREMENLIVOSŤ ---
     (
-        "Ako sa komplexne v genetickej a biologickej odbornej sfére mimoriadne definuje a inak presnejšie popisuje vžitý ustálený výraz premenlivosť?",
-        ["Jednoznačne vyjadruje fyziologickú i genetickú dlhodobú prísnu voľne danú trvalú obmedzujúcu a hlboko zakorenenú nehybnú neschopnosť druhových rodupríbuzných organizmov pružne a včasne a zložito sa v priebehu vyvíjať či premenlivo a občasne akokoľvek i málo meniť", 
-         "Termín definuje významnú význačnú trvalo nevyhnutnú i plne dôležitú úžasnú silne preukázateľnú adaptívnu evolučnú a prítomnú schopnosť rozličných biologických jedincov, ktorí pochádzajú z rovnakého druhu, navzájom sa od seba líšiť unikátnymi znakmi a vlastnosťami", 
-         "Pomenováva okrajovú bezpredmetnú fyziologickú vlastnosť prechodne dočasnej výhradne prejavovej biologicky vyčlenenej voľnej neobmedzujúcej premennej jedinečnej fyzickej nestabilnej i dočasnej premenlivej logickej i neprejavenej zriedkavej okrajovej meniteľnej dočasnej rýchlej neúplnej drobnej povrchovej vo vývoji neschopnej zmeny"],
+        "Ako sa odborne nazýva jav, kedy sa jedinci rovnakého druhu od seba líšia znakmi a vlastnosťami?",
+        ["Tento biologický jav nazývame prechodná modifikácia, ktorá nie je zapísaná v génoch jedinca", 
+         "Tento biologický jav nazývame premenlivosť, ktorá umožňuje druhu reagovať na podmienky prostredia", 
+         "Tento biologický jav nazývame stálosť druhu, ktorá zabezpečuje identický vzhľad všetkých jedincov"],
         1
     ),
     (
-        "Ktorý odborný akademický termín sa najčastejšie používa na označenie nededičnej premenlivosti vyvolanej prostredím?",
-        ["V zmysle trvalej zmeny genetického materiálu sa takáto vnútorná zmena trvalo narušujúca prítomný genóm najbežnejšie pomenúva termínom genetická mutácia", 
-         "Na označenie vonkajších bežných povrchových neprítomných a nestálych odoziev bežne vyvolaných prostredím slúži vedecký medzinárodný termín modifikácia", 
-         "Pri vysvetľovaní radikálnejších generačných prispôsobivých foriem výskytu dlhých časových epoch najšpecifickejšie zapadá vo fyziológii termín evolúcia"],
+        "Čo je podstatou nededičnej premenlivosti, ktorú odborne nazývame aj modifikácia?",
+        ["Spôsobuje trvalé a nevratné zmeny v génoch pohlavných buniek, ktoré sa prenášajú na potomkov", 
+         "Spôsobuje len dočasné zmeny organizmu (napr. vzhľad), ktoré sa prispôsobujú prostrediu a nededia sa", 
+         "Spôsobuje okamžité zdvojenie počtu chromozómov v jadre bunky, čím sa mení druhová vlastnosť"],
         1
     ),
     (
-        "Ktorý z nasledujúcich faktorov v prostredí preukázateľne vyvoláva dedičnú premenlivosť prostredníctvom mutácie génov?",
-        ["Normálna bežná trvalá dýchateľná vonkajšia voľná vzdušná zmes s prítomnosťou vyváženého množstva kyslíka potrebného pre život buniek", 
-         "Rôzne nebezpečné fyzikálne faktory ako ultrafialové a rádioaktívne žiarenie alebo chemické látky v potrave, vode a liekoch", 
-         "Bežná a prirodzená prechodná zmena vonkajšej vlhkosti a tlaku vzduchu, ktorá nespôsobuje žiadne trvalé zmeny v štruktúre DNA"],
+        "Aký vplyv má zvyčajne dedičná premenlivosť (mutácia) na živý organizmus?",
+        ["Je pre organizmy takmer vždy prospešná a zabezpečuje im okamžitú ochranu pred predátormi", 
+         "Je pre organizmy väčšinou škodlivá až smrteľná, hoci bola základnou podmienkou pre priebeh evolúcie", 
+         "Nemá na organizmus absolútne žiadny vplyv, pretože zmeny v génoch sa v praxi nikdy neprejavia"],
         1
     ),
     (
-        "Čo je podstatou biologického procesu známeho ako šľachtenie rastlín a živočíchov?",
-        ["Cielené a zámerné vzájomné kríženie vybraných jedincov s cieľom získania úplne nových odrôd rastlín a plemien zvierat s lepšími vlastnosťami", 
-         "Prirodzený a náhodný proces výberu silnejších jedincov v divokej prírode bez akéhokoľvek zásahu človeka do ich reprodukčného cyklu", 
-         "Laboratórne klonovanie identických kópií organizmov zo somatických buniek bez potreby pohlavného rozmnožovania alebo genetickej rekombinácie"],
+        "Ktoré z nasledujúcich ochorení patrí medzi typické dedične podmienené poruchy človeka?",
+        ["Bežné civilizačné ochorenie ako napr. silná obezita spôsobená nesprávnym spôsobom života", 
+         "Závažná porucha zrážania krvi nazývaná hemofília, alebo porucha vnímania farieb - farbosleposť", 
+         "Infekčné ochorenie dýchacích ciest ako napr. angína spôsobená bakteriálnou nákazou z okolia"],
+        1
+    ),
+    (
+        "Čo je hlavnou cieľovou úlohou genetického poradenstva pre mladé rodiny?",
+        ["Zabezpečiť okamžitú liečbu akejkoľvek nákazlivej choroby, ktorá sa práve v rodine vyskytla", 
+         "Umožniť predpovedať výskyt dedičných chorôb v rodinách a poskytnúť rady, ako im predchádzať", 
+         "Zmeniť pomocou liekov genetickú informáciu rodičov tak, aby deti nemali žiadne zlé vlastnosti"],
+        1
+    ),
+
+    # --- ŽIVOTNÉ PROSTREDIE A EKOLÓGIA ---
+    (
+        "Ktorá vedecká disciplína sa primárne zaoberá vzájomným pôsobením človeka a ekosystémov?",
+        ["Klasická biológia rastlín, ktorá skúma stavbu tiel a životné podmienky machov a papradí", 
+         "Moderná environmentalistika, ktorá využíva poznatky ekológie na ochranu životného prostredia", 
+         "Geológia, ktorá podrobne skúma zloženie zemskej kôry a vývoj hornín v dávnej minulosti Zeme"],
+        1
+    ),
+    (
+        "Čo presne z vedeckého hľadiska skúma a definuje veda nazývaná ekológia?",
+        ["Vzťahy medzi organizmami a ich životným prostredím, ako aj vzťahy medzi organizmami navzájom", 
+         "Chemické zloženie pôdy a vody v rôznych geografických oblastiach bez ohľadu na živé tvory", 
+         "Spôsoby priemyselnej výroby a ich vplyv na ekonomický rast krajín v rozvojových regiónoch"],
         0
+    ),
+    (
+        "Z akých troch základných zložiek sa podľa učebnice skladá životné prostredie človeka?",
+        ["Z biologických, bakteriálnych a vírusových zložiek, ktoré určujú zdravotný stav populácie", 
+         "Z prírodných (voda), umelých (obydlia) a sociálnych zložiek (ostatní ľudia v okolí)", 
+         "Z priemyselných, poľnohospodárskych a dopravných zložiek, ktoré tvoria základ ekonomiky"],
+        1
+    ),
+    (
+        "Ktoré zložky prostredia radíme medzi takzvané sociálne zložky životného prostredia?",
+        ["Všetky nerastné suroviny a energetické zdroje, ktoré človek využíva na kúrenie a svietenie", 
+         "Ostatní ľudia v našom okolí, ako sú napríklad spolužiaci, členovia rodiny alebo spolupracovníci", 
+         "Všetky technické vymoženosti a umelo vytvorené stavby vrátane cestných komunikácií a mostov"],
+        1
+    ),
+
+    # --- FAKTORY OVPLYVŇUJÚCE ŽIVOTNÉ PROSTREDIE ---
+    (
+        "Čo patrí medzi pozitívne ľudské zásahy do našej okolitej voľnej prírody?",
+        ["Nadmerné využívanie chemických postrekov na poliach pre zabezpečenie vyššej úrody plodín", 
+         "Plánovaná ochrana prírody a krajiny, výsadba mestských parkov alebo budovanie vetrolamov", 
+         "Rozširovanie ťažby nerastných surovín v chránených oblastiach s cieľom získania drahých kovov"],
+        1
+    ),
+    (
+        "Aký negatívny environmentálny vplyv má spaľovanie fosílnych palív v elektrárňach?",
+        ["Spôsobuje nadmerné hnojenie lesov, ktoré potom rastú oveľa rýchlejšie ako v minulosti", 
+         "Vedie k vzniku nebezpečných kyslých dažďov a k posilňovaniu takzvaného skleníkového efektu", 
+         "Zapríčiňuje okamžité vyčerpanie všetkých zásob podzemnej vody v okolí priemyselných zón"],
+        1
+    ),
+    (
+        "Ktoré z nasledujúcich zdrojov energie považujeme za takmer nevyčerpateľné?",
+        ["Zásoby fosílnych palív ako sú ropa, zemný plyn a všetky druhy energetického uhlia", 
+         "Prírodná energia Slnka, vetra, tečúcej vody a vnútorná geotermálna energia našej Zeme", 
+         "Látky využívané v jadrovej energetike, najmä štiepne materiály získané z hĺbkovej ťažby"],
+        1
+    ),
+    (
+        "Čo sú to takzvané civilizačné ochorenia a aká je ich hlavná príčina?",
+        ["Choroby spôsobené nesprávnym spôsobom života, znečisteným prostredím a nekvalitnou stravou", 
+         "Výhradne dedičné poruchy, ktoré sa prenášajú z generácie na generáciu bez vplyvu prostredia", 
+         "Krátkodobé vírusové infekcie, ktoré sa dajú vyliečiť bežne dostupnými antibiotikami v lekárni"],
+        0
+    ),
+    (
+        "Ktoré ochorenie radíme do skupiny civilizačných ochorení modernej doby?",
+        ["Hemofília a iné vrodené poruchy zrážania krvi, ktoré majú genetický pôvod od rodičov", 
+         "Cukrovka, rakovina, obezita alebo rôzne druhy silných alergií na látky v prostredí", 
+         "Bežná svalová horúčka po nadmernom cvičení, ktorá po krátkom čase sama úplne ustúpi"],
+        1
+    ),
+
+    # --- CHRÁNENÉ ÚZEMIA A STAROSTLIVOSŤ ---
+    (
+        "Čo je to národný park (v podmienkach Slovenskej republiky)?",
+        ["Maloplošné územie v meste určené na rekreáciu obyvateľov a kosenie trávy pre zver", 
+         "Veľkoplošné chránené územie s ekosystémami nezmenenými človekom, kde je ochrana prvoradá", 
+         "Ohradený areál určený na chov ohrozených druhov zvierat za účelom ich predaja do zoo"],
+        1
+    ),
+    (
+        "Ktorý z nasledujúcich národných parkov sa nachádza na území Slovenska?",
+        ["Národný park Yellowstone s unikátnymi gejzírmi a divokou prírodou v Severnej Amerike", 
+         "Tatranský národný park (TANAP), ktorý patrí k našim najvýznamnejším a najstarším parkom", 
+         "Národný park Serengeti v Afrike, známy obrovskými migráciami divých kopytníkov"],
+        1
+    ),
+    (
+        "Čo je hlavnou charakteristikou chránenej krajinnej oblasti (CHKO)?",
+        ["Je to veľmi malé územie o rozlohe niekoľkých metrov štvorcových s jedným vzácnym stromom", 
+         "Je to rozsiahlejšie územie s ekosystémami dôležitými na zachovanie celkovej biodiverzity", 
+         "Ide o priestor vytvorený človekom na výskum umelej inteligencie a moderných technológií"],
+        1
+    ),
+    (
+        "Aký objekt môžeme podľa zákona zaradiť medzi takzvané prírodné pamiatky?",
+        ["Veľké priemyselné haly, ktoré boli postavené v minulom storočí a stále slúžia výrobe", 
+         "Maloplošný ekosystém alebo prírodný objekt, ako napríklad vzácna jaskyňa alebo skala", 
+         "Moderné nákupné centrá postavené v blízkosti riek s cieľom zvýšenia cestovného ruchu"],
+        1
+    ),
+    (
+        "Čo je to takzvaná Červená kniha v kontexte ochrany prírody?",
+        ["Učebnica dejepisu pre stredné školy, ktorá popisuje krvavé udalosti v dejinách Európy", 
+         "Publikácia so zoznamom ohrozených, zriedkavých, vzácnych alebo inak významných druhov", 
+         "Zoznam všetkých poľovníckych revírov a predpisov pre odstrel lesnej zveri v krajine"],
+        1
+    ),
+    (
+        "Ktorý z týchto živočíchov patrí medzi chránené druhy na území Slovenska?",
+        ["Bežný potkan hnedý a myš domová, ktoré sa vyskytujú v blízkosti ľudských sídlisk", 
+         "Orol skalný, rys ostrovid alebo korytnačka močiarna, ktorej počet vo voľnej prírode klesá", 
+         "Holub domáci a vrabec domový, ktoré nie sú zákonom osobitne chránené ako vzácne druhy"],
+        1
+    ),
+    (
+        "Čo je to chránený areál (napr. Brezová stráň)?",
+        ["Obrovské územie siahajúce cez niekoľko okresov, kde je úplne zakázaný akýkoľvek pohyb", 
+         "Maloplošné územie s biocentrami regionálneho významu, ako je napríklad park či arborétum", 
+         "Priestor určený na ťažbu bazaltu a iných kameňov pre potreby stavebného priemyslu"],
+        1
     )
 ]
 
@@ -198,11 +258,11 @@ class BiologiaTestApp:
         frame.place(relx=0.5, rely=0.5, anchor="center")
 
         tk.Label(frame, text="🧬 Biológia", font=self.font_title, bg=self.bg, fg=self.highlight).pack(pady=(0, 5))
-        tk.Label(frame, text="Test vedomostí", font=("Segoe UI", 16), bg=self.bg, fg=self.fg).pack(pady=(0, 5))
+        tk.Label(frame, text="Kompletný test (Genetika + Ekológia)", font=("Segoe UI", 16), bg=self.bg, fg=self.fg).pack(pady=(0, 5))
         tk.Label(frame, text="20 otázok • A / B / C", font=self.font_small, bg=self.bg, fg="#888").pack(pady=(0, 30))
 
         btn = tk.Button(
-            frame, text="▶  Začať test", font=self.font_btn, bg=self.highlight, fg="white",
+            frame, text="▶  Začať nový test", font=self.font_btn, bg=self.highlight, fg="white",
             activebackground="#c0392b", activeforeground="white", relief="flat",
             cursor="hand2", padx=30, pady=10, command=self._zacat_test
         )
@@ -366,56 +426,47 @@ class BiologiaTestApp:
         cesta = filedialog.asksaveasfilename(
             defaultextension=".docx",
             filetypes=[("Word dokument", "*.docx")],
-            initialfile=f"biologia_test_{self.skore}.docx",
+            initialfile=f"vysledky_testu_{self.skore}.docx",
             title="Uložiť test ako Word dokument"
         )
         if not cesta:
             return
 
         doc = Document()
-        nadpis = doc.add_heading("Biológia – Test vedomostí", level=1)
+        nadpis = doc.add_heading("Biológia – Výsledky testu", level=1)
         for run in nadpis.runs:
             run.font.color.rgb = RGBColor(0x0f, 0x34, 0x60)
 
         pocet = len(self.aktualne_otazky)
         pct = int(self.skore / pocet * 100) if pocet > 0 else 0
-        doc.add_paragraph(f"Skóre: {self.skore} / {pocet}  ({pct} %)")
+        doc.add_paragraph(f"Celkové skóre: {self.skore} / {pocet}  ({pct} %)")
         doc.add_paragraph("")
 
         labels = ["A", "B", "C"]
 
         for i, (otazka_text, moja_odpoved, spravne, spravna_odpoved) in enumerate(self.odpovede_log):
-            povodna = self.aktualne_otazky[i]
-            moznosti = povodna[1]
-
             p = doc.add_paragraph()
             run = p.add_run(f"{i + 1}. {otazka_text}")
             run.bold = True
-            run.font.size = Pt(12)
-
-            for j, moznost in enumerate(moznosti):
-                p2 = doc.add_paragraph(f"    {labels[j]})  {moznost}")
-                p2.paragraph_format.space_after = Pt(2)
+            run.font.size = Pt(11)
 
             if spravne:
                 vysl = doc.add_paragraph()
-                run = vysl.add_run(f"    ✓ Tvoja odpoveď: {moja_odpoved} – SPRÁVNE")
+                run = vysl.add_run(f"    ✓ Tvoja správna odpoveď: {moja_odpoved}")
                 run.font.color.rgb = RGBColor(0x27, 0xAE, 0x60)
-                run.bold = True
             else:
                 vysl = doc.add_paragraph()
-                run = vysl.add_run(f"    ✗ Tvoja odpoveď: {moja_odpoved} – NESPRÁVNE")
+                run = vysl.add_run(f"    ✗ Tvoja nesprávna odpoveď: {moja_odpoved}")
                 run.font.color.rgb = RGBColor(0xE7, 0x4C, 0x3C)
-                run.bold = True
 
                 vysl2 = doc.add_paragraph()
-                run2 = vysl2.add_run(f"    → Správna odpoveď: {spravna_odpoved}")
+                run2 = vysl2.add_run(f"    → Správna odpoveď mala byť: {spravna_odpoved}")
                 run2.font.color.rgb = RGBColor(0x27, 0xAE, 0x60)
 
             doc.add_paragraph("")
 
         doc.save(cesta)
-        messagebox.showinfo("Uložené", f"Test bol uložený do:\n{cesta}")
+        messagebox.showinfo("Uložené", f"Test bol úspešne uložený do:\n{cesta}")
 
     def _vycisti(self):
         for widget in self.root.winfo_children():
